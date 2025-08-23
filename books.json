@@ -1,0 +1,82 @@
+[
+  {
+    "name": "1984",
+    "author": "George Orwell",
+    "description": "A dystopian novel about totalitarianism, surveillance, and control.",
+    "pages": 328,
+    "genre": "Dystopian",
+    "cover": "covers/1984.jpg"
+  },
+  {
+    "name": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "description": "A novel exploring themes of justice, morality, and racism in the Deep South.",
+    "pages": 281,
+    "genre": "Classic",
+    "cover": "covers/To_Kill_a_Mockingbird.jpg"
+  },
+  {
+    "name": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "description": "A romantic comedy of manners centered on love and social expectations.",
+    "pages": 279,
+    "genre": "Romance",
+    "cover": "covers/Pride_and_Prejudice.jpg"
+  },
+  {
+    "name": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "description": "A critique of the American Dream set in the Jazz Age.",
+    "pages": 180,
+    "genre": "Classic",
+    "cover": "covers/The_Great_Gatsby.jpg"
+  },
+  {
+    "name": "Moby-Dick",
+    "author": "Herman Melville",
+    "description": "An epic tale of obsession and revenge between a whaling captain and a great white whale.",
+    "pages": 635,
+    "genre": "Adventure",
+    "cover": "covers/Moby-Dick.jpg"
+  },
+  {
+    "name": "The Catcher in the Rye",
+    "author": "J.D. Salinger",
+    "description": "A coming-of-age story about alienation and teenage angst.",
+    "pages": 214,
+    "genre": "Classic",
+    "cover": "covers/The_Catcher_in_the_Rye.jpg"
+  },
+  {
+    "name": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "description": "A fantasy adventure of Bilbo Baggins' journey to reclaim treasure from a dragon.",
+    "pages": 310,
+    "genre": "Fantasy",
+    "cover": "covers/The_Hobbit.jpg"
+  },
+  {
+    "name": "Fahrenheit 451",
+    "author": "Ray Bradbury",
+    "description": "A dystopian novel where books are outlawed and burned to suppress ideas.",
+    "pages": 194,
+    "genre": "Dystopian",
+    "cover": "covers/Fahrenheit_451.jpg"
+  },
+  {
+    "name": "Crime and Punishment",
+    "author": "Fyodor Dostoevsky",
+    "description": "A psychological exploration of morality, guilt, and redemption.",
+    "pages": 671,
+    "genre": "Philosophical Fiction",
+    "cover": "covers/Crime_and_Punishment.jpg"
+  },
+  {
+    "name": "The Brothers Karamazov",
+    "author": "Fyodor Dostoevsky",
+    "description": "A deep philosophical novel exploring faith, free will, and morality.",
+    "pages": 824,
+    "genre": "Philosophical Fiction",
+    "cover": "covers/The_Brothers_Karamazov.jpg"
+  }
+]

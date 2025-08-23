@@ -4,10 +4,73 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Odin Library</title>
-    <link href="./static/main.css">
+    <link rel="stylesheet" href="./static/main.css">
     <script src="./app.js" defer></script>
 </head>
 <body>
-    body
+    <div class="container">
+        <header>
+            <div class="header-left">
+                <button class="sidebar-toggle">☰</button>
+                <div class="logo">Odin Library</div>
+            </div>
+
+            <div class="header-center">
+                <input type="text" placeholder="Search books..." />
+            </div>
+
+            <div class="header-right">
+                <button class="add-book">➕ Add Book</button>
+                <div class="notifications">🔔</div>
+                <div class="profile">
+                👤
+                <div class="profile-dropdown">
+                    <button>Profile</button>
+                    <button>Settings</button>
+                    <button>Logout</button>
+                </div>
+                </div>
+            </div>
+        </header>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#">🏠 Home</a></li>
+                <li><a href="#">📚 All Books</a></li>
+                <li>
+                    🗂 Genres
+                    <ul class="sub-links">
+                        <li><a href="#">Fantasy</a></li>
+                        <li><a href="#">Sci-Fi</a></li>
+                        <li><a href="#">Philosophy</a></li>
+                        <li><a href="#">History</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">📖 Reading Lists</a></li>
+                <li><a href="#">🗄 Archives</a></li>
+            </ul>
+        </nav>
+        <!-- Add Book Modal -->
+        <div id="add-book-form" class="modal hidden">
+            <div class="modal-content">
+                <h2>Add New Book</h2>
+                <form id="book-form">
+                <label>Title: <input type="text" name="name" required></label>
+                <label>Author: <input type="text" name="author" required></label>
+                <label>Description: <textarea name="description" required></textarea></label>
+                <label>Pages: <input type="number" name="pages" required></label>
+                <label>Genre: <input type="text" name="genre" required></label>
+                <label>Cover URL: <input type="text" name="cover" placeholder="Optional"></label>
+                <div class="modal-buttons">
+                    <button type="submit">Add Book</button>
+                    <button type="button" id="cancel-add-book">Cancel</button>
+                </div>
+                </form>
+            </div>
+        </div>
+
+        <section class="content">
+        </section>
+        <footer></footer>
+    </div>
 </body>
 </html>
